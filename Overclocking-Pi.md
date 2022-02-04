@@ -1,0 +1,1 @@
+Copy the contents of <your device model>.txt from Pi configs folder to `/boot/config.txt` or PiOS or to `/boot/firmware/config.txt` when running ubuntu server.
