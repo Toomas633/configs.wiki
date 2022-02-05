@@ -1,6 +1,6 @@
 Automatic cloning, building and configuring of xmrig for PiOSx64 or Ubuntu (server).
 * Asks for your wallet address and mining pool URL with port *(for example gulf.moneroocean.com:10128)* and device/miner name.
-* Creates a specific *miner* user so your home folder won't be cluttered.
+* Creates a specific *"miner"* user so your home folder won't be cluttered.
 * Autoconfigures for startup and control as service *(xmrig.service)*.
 ### How to install:
 * Download the file with `sudo wget https://raw.githubusercontent.com/Toomas633/configs/main/installers/xmrig.sh`
